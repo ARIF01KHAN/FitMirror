@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960857006183",
+    "project_id": "cloth-trial-97c80",
+    "storage_bucket": "cloth-trial-97c80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960857006183:android:fc43ba5e74ae6a40a2b4c2",
+        "android_client_info": {
+          "package_name": "com.example.modelgenerator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4DDsncZdKfd6BS7FE3bdwLaMK4hBcrEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
